@@ -361,3 +361,8 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+/SportsScraping/La_Liga_2025-11-08.txt
+/SportsScraping/NFL_2025-11-08.txt
+/SportsScraping/Premier_League_2025-11-08.txt
+/SportsScraping/Premier_League_2025-11-09.txt
+/SportsScraping/UEFA_Champions_League_2025-11-08.txt
